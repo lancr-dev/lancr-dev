@@ -26,7 +26,7 @@ I am both Web Designer and a Web Developer <br> that help personal brands, entre
 
 ### AI & Automation:
 ![OpenAI](https://img.shields.io/badge/OpenAI-black?style=for-the-badge&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-%23d85206?style=for-the-badge&logo=n8n&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-%23FCFCFD?style=for-the-badge&logo=n8n&logoColor=%23EA4B71)
 
 ### Currently Upskilling:
 ![Next JS](https://img.shields.io/badge/NEXT%20JS-black?style=for-the-badge&logo=next.js)
