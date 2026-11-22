@@ -20,12 +20,13 @@ I am both Web Designer and a Web Developer <br> that help personal brands, entre
 ### Platform & Tools:
 ![Git](https://img.shields.io/badge/Git-white?style=for-the-badge&logo=git&logoColor=%23F1502F)
 ![Github](https://img.shields.io/badge/github-black?style=for-the-badge&logo=github&logoColor=white)
-![GSC](https://img.shields.io/badge/GSC-blue?style=for-the-badge&logo=seo)
+![GSC](https://img.shields.io/badge/GSC-white?style=for-the-badge&logo=google&logoColor=blue)
 ![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-%23F48120?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 ### AI & Automation:
 ![OpenAI](https://img.shields.io/badge/OpenAI-black?style=for-the-badge&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-white?style=for-the-badge&logo=google&logoColor=blue)
 ![n8n](https://img.shields.io/badge/n8n-%23FCFCFD?style=for-the-badge&logo=n8n&logoColor=%23EA4B71)
 
 ### Currently Upskilling:
