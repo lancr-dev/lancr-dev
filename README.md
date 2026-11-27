@@ -25,7 +25,7 @@ I am both Web Designer and a Web Developer <br> that help personal brands, entre
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-%23F48120?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 ### AI & Automation:
-![OpenAI](https://img.shields.io/badge/OpenAI-black?style=for-the-badge&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-black?style=for-the-badge&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-white?style=for-the-badge&logo=google&logoColor=blue)
 ![n8n](https://img.shields.io/badge/n8n-%23FCFCFD?style=for-the-badge&logo=n8n&logoColor=%23EA4B71)
 
